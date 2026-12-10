@@ -22,7 +22,7 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",
     "astro": "^7.4.13",
-    "axios": "^1.21.1"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "sharp": "^0.35.6"
